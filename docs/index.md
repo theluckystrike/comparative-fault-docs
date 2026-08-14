@@ -6,7 +6,7 @@ responsibility — and US states do that in four materially different ways.
 
 `comparative-fault` is a pure-Rust, zero-dependency crate implementing all four
 regimes. It is the math behind the
-[WorthMyClaim settlement estimator](https://worthmyclaim.com/), a free tool for
+[the WorthMyClaim page on index worthmyclaim settlement](https://worthmyclaim.com/), a free tool for
 sizing injury claims.
 
 ## The four regimes
@@ -59,4 +59,4 @@ assert!((net_recovery(100_000.0, 0.50, Rule::Modified51) - 50_000.0).abs() < 1e-
 
 - Crate: [`comparative-fault` on crates.io](https://crates.io/crates/comparative-fault)
 - API docs: [docs.rs/comparative-fault](https://docs.rs/comparative-fault)
-- Interactive tool: [WorthMyClaim settlement estimator](https://worthmyclaim.com/)
+- Interactive tool: [run it through WorthMyClaim](https://worthmyclaim.com/)

@@ -1,7 +1,7 @@
 # Examples
 
 Every figure below is reproducible with `cargo run`, or against the
-[WorthMyClaim settlement estimator](https://worthmyclaim.com/).
+[WorthMyClaim's examples worthmyclaim settlement](https://worthmyclaim.com/).
 
 ## The 50/51 divergence
 
